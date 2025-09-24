@@ -1,42 +1,31 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* PrimeFlex */
+@import "primeflex/primeflex.css";
+
+/* PrimeReact themes */
+@import "primereact/resources/themes/lara-light-blue/theme.css";
+@import "primereact/resources/primereact.min.css";
+
+/* PrimeIcons */
+@import "primeicons/primeicons.css";
+
+/* Fondo con gradiente suave para pantallas de auth */
+.auth-bg {
+  background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(236,72,153,0.12));
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Efecto glassmorphism para la tarjeta de registro */
+.glass-card {
+  backdrop-filter: saturate(160%) blur(6px);
+  background: rgba(255,255,255,0.9);
 }
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
+/* Forzar header blanco en DataTable */
+.p-datatable .p-datatable-header {
+  background: #ffffff;
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+.p-datatable .p-datatable-loading-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
